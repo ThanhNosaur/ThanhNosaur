@@ -39,8 +39,12 @@
 ## 📊 GitHub stats
 
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ThanhNosaur&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThanhNosaur&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ThanhNosaur&theme=tokyonight" alt="GitHub stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ThanhNosaur&theme=tokyonight" alt="Top languages" />
+</p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=ThanhNosaur&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
